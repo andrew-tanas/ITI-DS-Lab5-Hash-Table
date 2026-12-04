@@ -1,0 +1,14 @@
+HashTable consists of:
+    1- Key data
+    2- Hashig function
+    3- Table index( array of pointer dynamic pointer of pointer)
+    4- collision handling technique
+
+collision handling techniques:
+    1-Opening Address:
+        1- linear
+        2- quadradic
+        3- double // has two hashing functions // 58
+    2- Chainning:
+        1- using LinkedList
+
